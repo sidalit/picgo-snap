@@ -6,5 +6,8 @@ export XDG_CONFIG_HOME="$SNAP_USER_COMMON/.config"
 export XDG_CACHE_HOME="$SNAP_USER_COMMON/.cache"
 mkdir -p "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME"
 
+# GNOME reads the tray icon by path, and the snap's /tmp is private.
+export TMPDIR="$XDG_RUNTIME_DIR"
+
 # browser-support does not allow Chromium's sandbox; AppArmor confines the snap.
 exec "$SNAP/opt/picgo/PicGo" --no-sandbox "$@"
