@@ -1,6 +1,6 @@
 name: picgo
 base: core26
-version: '3.0.3'
+version: '3.1.0'
 title: PicGo
 icon: snap/gui/picgo.png
 summary: Upload images to image hosts and copy the Markdown link
